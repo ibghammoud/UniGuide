@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f9fd">
+  <script>try{if(localStorage.getItem("uniguide-theme")==="dark"){document.documentElement.dataset.theme="dark";}}catch(e){}</script>
+  <meta name="description" content="UniGuide: a multilingual guide for international applicants and students at Lobachevsky University.">
+  <meta property="og:title" content="UniGuide | International students at UNN">
+  <meta property="og:description" content="Admission, study, documents, accommodation and support in one multilingual guide.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-cover.webp">
+  <title>UniGuide | International students at UNN</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="polish.css">
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="UniGuide home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M24 4C13.8 4 6 11.7 6 21.1c0 12.1 18 23 18 23s18-10.9 18-23C42 11.7 34.2 4 24 4Z" fill="currentColor"/><circle cx="24" cy="20" r="7" fill="#fff"/><path d="m9 8 15-5 15 5-15 5-15-5Z" fill="#0d2340"/><path d="M13 10v7m22-7v7" stroke="#0d2340" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-word">UniGuide</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <button class="nav-link active" data-category="all" data-i18n="navAll">All topics</button>
+        <button class="nav-link" data-category="admissions" data-i18n="navAdmissions">Admission</button>
+        <button class="nav-link" data-category="study" data-i18n="navStudy">Study</button>
+        <button class="nav-link" data-category="documents" data-i18n="navDocuments">Documents &amp; visa</button>
+        <button class="nav-link" data-category="housing" data-i18n="navHousing">Accommodation</button>
+        <button class="nav-link" data-category="support" data-i18n="navSupport">Support</button>
+      </nav>
+      <div class="header-tools">
+        <div class="language-switch" role="group" aria-label="Language">
+          <button class="lang-btn active" data-lang="ru" aria-pressed="true">RU</button>
+          <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button class="lang-btn" data-lang="ar" aria-pressed="false">AR</button>
+        </div>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 15.4A8.5 8.5 0 0 1 8.6 3.7 8.6 8.6 0 1 0 20.3 15.4Z"/></svg>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="eyebrow">A guide for international students at UNN</span></div>
+          <h1 data-i18n="heroTitle">A clearer start<br>at university.</h1>
+          <p class="hero-description" data-i18n="heroDescription">Admission, studies and everyday student questions in one place. In Russian, English and Arabic.</p>
+          <form class="search-form" id="searchForm" role="search">
+            <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></span>
+            <input id="searchInput" type="search" autocomplete="off" placeholder="Try: registration, dormitory, admission" data-i18n-placeholder="searchPlaceholder" aria-label="Search UniGuide">
+            <button type="submit" class="search-submit" data-i18n="searchButton">Search</button>
+          </form>
+          <div class="hero-footnote"><span class="check-mark">&#10003;</span><span data-i18n="heroNote">Information is linked to official university resources</span></div>
+          <div class="hero-actions">
+            <a class="button-primary" href="#library"><span data-i18n="libraryHeading">Useful information</span><span aria-hidden="true">&#8599;</span></a>
+            <a class="button-quiet" href="#supportSection"><span data-i18n="contactsLink">Contacts</span><span aria-hidden="true">&#8599;</span></a>
+          </div>
+        </div>
+        <aside class="hero-aside" aria-label="UniGuide overview">
+          <div class="aside-card aside-primary">
+            <div class="aside-topline"><span class="mini-label" data-i18n="quickGuide">QUICK ACCESS</span><span class="aside-spark" aria-hidden="true">&#10022;</span></div>
+            <div class="aside-number" id="topicCount">27</div>
+            <div class="aside-title" data-i18n="asideCards">help topics</div>
+            <div class="aside-rule"></div>
+            <div class="aside-languages"><span>RU</span><span>EN</span><span>AR</span><small data-i18n="asideLanguages">three languages</small></div>
+          </div>
+          <div class="aside-note"><span class="note-icon">i</span><p data-i18n="asideNotice">Requirements and deadlines may change. Always confirm details with the official source before submitting documents.</p></div>
+          <div class="quick-link-stack" id="quickLinks" aria-label="Useful university links"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="start-section">
+      <div class="container start-layout">
+        <div class="start-intro">
+          <p class="section-kicker" data-i18n="quickGuide">QUICK ACCESS</p>
+          <h2 data-i18n="startTitle">Your first steps</h2>
+          <p class="section-subtitle" data-i18n="startDescription">Choose a topic or use search.</p>
+          <div class="progress-track" aria-label="Checklist progress"><span id="progressBar"></span></div>
+          <p class="progress-caption" id="progressCaption"></p>
+          <button class="text-button" id="resetChecklist" type="button" data-i18n="clearFilters">Clear</button>
+        </div>
+        <div class="starter-checklist" id="starterChecklist"></div>
+      </div>
+    </section>
+
+    <section class="category-section container" aria-labelledby="categoryHeading2">
+      <div class="section-heading compact-heading">
+        <div><p class="section-kicker" data-i18n="exploreKicker">EXPLORE</p><h2 id="categoryHeading2" data-i18n="categoryHeading">What do you need help with?</h2></div>
+        <p class="section-subtitle" data-i18n="categorySubtitle">Choose a topic or use search.</p>
+      </div>
+      <div class="category-grid" id="categoryGrid">
+        <button class="category-tile" data-category="admissions"><span class="tile-icon icon-admission" aria-hidden="true">&#8599;</span><span class="tile-text" data-i18n="navAdmissions">Admission</span><span class="tile-arrow" aria-hidden="true">&#8599;</span></button>
+        <button class="category-tile" data-category="study"><span class="tile-icon icon-study" aria-hidden="true">&#9638;</span><span class="tile-text" data-i18n="navStudy">Study</span><span class="tile-arrow" aria-hidden="true">&#8599;</span></button>
+        <button class="category-tile" data-category="documents"><span class="tile-icon icon-documents" aria-hidden="true">&#9635;</span><span class="tile-text" data-i18n="navDocuments">Documents &amp; visa</span><span class="tile-arrow" aria-hidden="true">&#8599;</span></button>
+        <button class="category-tile" data-category="housing"><span class="tile-icon icon-housing" aria-hidden="true">&#8962;</span><span class="tile-text" data-i18n="navHousing">Accommodation</span><span class="tile-arrow" aria-hidden="true">&#8599;</span></button>
+        <button class="category-tile support-tile" data-category="support"><span class="tile-icon icon-support" aria-hidden="true">?</span><span class="tile-text" data-i18n="navSupport">Support</span><span class="tile-arrow" aria-hidden="true">&#8599;</span></button>
+      </div>
+    </section>
+
+    <section class="library-section container" id="library" aria-labelledby="libraryHeading">
+      <div class="section-heading library-heading">
+        <div><p class="section-kicker" data-i18n="libraryKicker">KNOWLEDGE BASE</p><h2 id="libraryHeading" data-i18n="libraryHeading">Useful information</h2><p class="section-subtitle" id="resultsCaption" data-i18n="librarySubtitle">Short guides with links to official sources.</p></div>
+        <div class="library-actions">
+          <button class="saved-toggle" id="savedToggle" aria-pressed="false"><span aria-hidden="true">&#9734;</span><span data-i18n="saved">Saved</span><span class="saved-count" id="savedCount">0</span></button>
+          <button class="clear-filter" id="clearFilter" hidden data-i18n="clearFilters">Clear</button>
+        </div>
+      </div>
+      <div class="library-toolbar">
+        <div class="filter-row" id="filterRow" aria-label="Category filters">
+          <button class="filter-chip active" data-category="all" data-i18n="filterAll">All</button>
+          <button class="filter-chip" data-category="admissions" data-i18n="navAdmissions">Admission</button>
+          <button class="filter-chip" data-category="study" data-i18n="navStudy">Study</button>
+          <button class="filter-chip" data-category="documents" data-i18n="navDocuments">Documents &amp; visa</button>
+          <button class="filter-chip" data-category="housing" data-i18n="navHousing">Accommodation</button>
+          <button class="filter-chip" data-category="support" data-i18n="navSupport">Support</button>
+        </div>
+      </div>
+      <div class="cards-grid" id="cardsGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><div class="empty-icon">&#8981;</div><h3 data-i18n="emptyTitle">No results found</h3><p data-i18n="emptyText">Try another search phrase or choose a different topic.</p><button class="button-secondary" id="emptyReset" data-i18n="clearFilters">Clear</button></div>
+    </section>
+
+    <section class="support-section" id="supportSection">
+      <div class="container support-layout">
+        <div class="support-intro">
+          <p class="section-kicker" data-i18n="supportKicker">NEED HELP?</p>
+          <h2 data-i18n="supportHeading">Contact the right university office.</h2>
+          <p data-i18n="supportDescription">For admission, visa, housing and adaptation questions, contact the relevant UNN department directly.</p>
+          <p class="support-address" data-i18n="supportAddress">23 Gagarin Avenue, Building 2, Nizhny Novgorod, 603022, Russia.</p>
+          <a class="text-link" href="https://int.unn.ru/kontakty/" target="_blank" rel="noopener noreferrer"><span data-i18n="allContacts">All contacts on the UNN website</span><span aria-hidden="true">&#8599;</span></a>
+        </div>
+        <div class="contacts-grid" id="contactsGrid"></div>
+      </div>
+    </section>
+
+    <section class="source-strip container">
+      <div class="source-mark" aria-hidden="true">&#10003;</div>
+      <div><strong data-i18n="sourceTitle">Official sources come first</strong><p data-i18n="sourceText">UniGuide helps you find information, but it does not replace official university instructions. Always check the current requirements through the source link on each card.</p></div>
+      <span class="source-date" id="globalChecked">23.11.2026</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 4C13.8 4 6 11.7 6 21.1c0 12.1 18 23 18 23s18-10.9 18-23C42 11.7 34.2 4 24 4Z" fill="currentColor"/><circle cx="24" cy="20" r="7" fill="#fff"/></svg></span><span class="brand-word">UniGuide</span></a>
+      <p data-i18n="footerText">A multilingual digital guide for international students at UNN.</p>
+      <div class="footer-links"><a href="https://www.unn.ru/" target="_blank" rel="noopener noreferrer" data-i18n="universitySite">University website</a><a href="https://int.unn.ru/kontakty/" target="_blank" rel="noopener noreferrer" data-i18n="contactsLink">Contacts</a></div>
+      <small data-i18n="footerMeta">Independent student information project | 2026</small>
+    </div>
+  </footer>
+
+  <dialog class="article-dialog" id="articleDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-shell">
+      <div class="dialog-header"><span class="dialog-category" id="dialogCategory"></span><button class="icon-button close-dialog" id="closeDialog" aria-label="Close">&#215;</button></div>
+      <div class="dialog-content">
+        <div class="dialog-icon" id="dialogIcon" aria-hidden="true"></div>
+        <h2 id="dialogTitle"></h2>
+        <p class="dialog-summary" id="dialogSummary"></p>
+        <div class="dialog-body" id="dialogBody"></div>
+        <div class="dialog-source-line"><span data-i18n="sourceLabel">Official source</span><strong id="dialogSourceName"></strong></div>
+        <div class="dialog-meta"><span class="verified-dot"></span><span id="dialogChecked"></span></div>
+        <div class="dialog-actions">
+          <a class="button-primary" id="dialogSource" href="#" target="_blank" rel="noopener noreferrer"><span data-i18n="openOfficial">Open official source</span><span aria-hidden="true">&#8599;</span></a>
+          <button class="button-secondary" id="dialogSave"><span aria-hidden="true">&#9734;</span><span data-i18n="saveArticle">Save</span></button>
+          <button class="button-secondary" id="dialogShare" type="button" data-i18n="shareAction">Share</button>
+          <button class="button-secondary" id="dialogPrint" type="button" data-i18n="printAction">Print</button>
+        </div>
+        <p class="dialog-disclaimer" data-i18n="dialogDisclaimer">Before making decisions, confirm current requirements and deadlines on the university website.</p>
+      </div>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+  <script src="enhancements.js" defer></script>
+  <script src="theme.js" defer></script>
+</body>
+</html>

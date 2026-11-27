@@ -1,0 +1,8 @@
+UniGuide Professional Student Portal
+Version: 2.1
+Update: Optional dark theme with saved preference
+Review date: 23 November 2026
+Languages: Russian, English, Arabic
+Information topics: 27
+Categories: 5
+Architecture: Static web application with PWA shell caching
