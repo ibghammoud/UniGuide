@@ -158,5 +158,16 @@ $('#dialogSave').addEventListener('click',()=>{if(state.selected)toggleSaved(sta
 $('#menuToggle').addEventListener('click',()=>{const open=$('#mainNav').classList.toggle('open');$('#menuToggle').setAttribute('aria-expanded',String(open));});
 $('#mainNav').addEventListener('click',e=>{const b=e.target.closest('[data-category]');if(b)setCategory(b.dataset.category);});
 
+document.querySelectorAll('.brand[href="#top"]').forEach(brand => {
+    brand.addEventListener('click', event => {
+        event.preventDefault();
+
+        window.scrollTo({
+            top: 0,
+            behavior: 'instant'
+        });
+    });
+});
+
 applyLanguage();
 if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
